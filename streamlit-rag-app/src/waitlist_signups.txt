@@ -1,0 +1,4 @@
+[2026-04-27 12:53:49] name=Test User | email=test@example.com | phone=404-555-1212
+[2026-04-27 12:55:35] name=Rehan Parwani | email=rehanparwani@gmail.com | phone=4088632679
+[2026-04-27 13:03:45] name=Ronit Jain | email=rjain3@gatech.edu | phone=4088632679
+[2026-04-27 17:41:20] name=Tanmay | email=Tanmay@haldiya.com | phone=11111111111
