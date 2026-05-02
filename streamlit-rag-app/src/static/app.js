@@ -623,6 +623,15 @@ const refPanelCount = $("#refPanelCount");
 const csCourseDd = $("#csCourseDd");
 const csCourseValue = $("#csCourseValue");
 
+// --- TOGGLE LISTENER HERE ---
+const refToggleBtn = $("#refToggleBtn");
+const chatSplit = $("#chatSplit");
+if (refToggleBtn && chatSplit) {
+  refToggleBtn.addEventListener('click', () => {
+    chatSplit.classList.toggle('ref-collapsed');
+  });
+}
+
 function updateReferenceCount() {
   const count = refPanel.querySelectorAll(".cs-ref-card").length;
   refPanelCount.textContent = count > 0 ? String(count) : "";

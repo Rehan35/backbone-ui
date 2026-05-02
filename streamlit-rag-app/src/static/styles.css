@@ -384,9 +384,10 @@ html, body {
 .app-exit {
   display: none;
   position: absolute;
-  top: 16px;
-  right: 24px;
-  z-index: 20;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
   padding: 6px 16px;
   border: 1px solid rgba(229,72,77,0.35);
   border-radius: var(--r);
@@ -1641,6 +1642,7 @@ html, body {
 }
 
 .cs-ref-card {
+  flex-shrink: 0;
   border: 1px solid var(--bd);
   border-radius: 10px;
   background: var(--s1);
@@ -1744,6 +1746,7 @@ html, body {
   padding: 14px;
   min-height: 0;
   gap: 12px;
+  transition: width 0.2s ease, max-width 0.2s ease;
 }
 
 .cs-thread {
@@ -2143,4 +2146,19 @@ html, body {
     text-align: center;
     white-space: nowrap;
   }
+}
+
+/* ── Toggle Source Material Panel ───────────────────────── */
+#refToggleBtn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.chat-split.ref-collapsed .cs-left {
+  display: none !important;
+}
+
+.chat-split.ref-collapsed .cs-side {
+  width: 100%;
+  max-width: none;
+  flex: 1;
 }
